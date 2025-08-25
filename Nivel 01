@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    int tabuleiro[5][5] = {0};
+
+    // Navio horizontal (linha 1)
+    for (int j = 1; j < 4; j++) {
+        tabuleiro[1][j] = 3;
+    }
+
+    // Navio vertical (coluna 3)
+    for (int i = 2; i < 5; i++) {
+        tabuleiro[i][3] = 3;
+    }
+
+    printf("Tabuleiro 5x5 - Nível Novato:\n");
+    for (int i = 0; i < 5; i++) {
+        for (int j = 0; j < 5; j++) {
+            printf("%d ", tabuleiro[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
